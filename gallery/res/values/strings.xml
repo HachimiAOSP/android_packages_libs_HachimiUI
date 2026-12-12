@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="gallery_name">HachimiUI Gallery</string>
+    <string name="gallery_home">Home settings</string>
+    <string name="gallery_about">About tablet</string>
+    <string name="gallery_storage">Storage</string>
+    <string name="gallery_examples">Examples</string>
+    <string name="gallery_home_summary">Workspace, dock and gestures</string>
+    <string name="gallery_about_summary">Device name, hardware and storage</string>
+    <string name="gallery_scaffolds">This catalog uses SearchScaffold. Open SettingsScaffold in the tablet example.</string>
+    <string name="gallery_panes">Open home settings. At 720 dp or wider, categories and details appear side by side.</string>
+    <string name="gallery_usage">92 GB of 256 GB used</string>
+    <string name="gallery_empty">No matching components</string>
+    <string name="gallery_simulated">Sample data only. Changes stay in this preview.</string>
+    <string name="gallery_percent">%1$s  %2$d%%</string>
+    <string name="gallery_general">General</string>
+    <string name="gallery_workspace">Home screen</string>
+    <string name="gallery_dock">Dock</string>
+    <string name="gallery_drawer">App drawer</string>
+    <string name="gallery_gestures">Gestures</string>
+    <string name="gallery_themed">Themed icons</string>
+    <string name="gallery_locked">Lock home screen layout</string>
+    <string name="gallery_labels">Show app labels</string>
+    <string name="gallery_scale">Icon size</string>
+    <string name="gallery_taskbar">Show taskbar</string>
+    <string name="gallery_search_bar">Show search bar</string>
+    <string name="gallery_suggestions">Show suggested apps</string>
+    <string name="gallery_keyboard">Open keyboard automatically</string>
+    <string name="gallery_double_tap">Double tap to sleep</string>
+    <string name="gallery_android">Android</string>
+    <string name="gallery_device_name">Device name</string>
+    <string name="gallery_demo_name">Name in preview</string>
+    <string name="gallery_processor">Processor</string>
+    <string name="gallery_memory">Memory</string>
+    <string name="gallery_kernel">Kernel</string>
+    <string name="gallery_battery">Battery</string>
+    <string name="gallery_version">Hachimi version</string>
+    <string name="gallery_android_details">Android 17 QPR2</string>
+    <string name="gallery_processor_details">Qualcomm Snapdragon 8 Gen 2 (SM8550)</string>
+    <string name="gallery_memory_details">12 GB LPDDR5X</string>
+    <string name="gallery_storage_details">System 24 GB\nApps 38 GB\nMedia 30 GB\nAvailable 164 GB</string>
+    <string name="gallery_kernel_details">5.15.220 bkk-CaT R1</string>
+    <string name="gallery_battery_details" formatted="false">82% remaining\n10,000 mAh</string>
+    <string name="gallery_version_details">HachimiAOSP 17.2\nXiaomi Pad 6S Pro 12.4</string>
+</resources>
