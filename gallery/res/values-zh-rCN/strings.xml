@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <string name="gallery_name">HachimiUI 组件库</string>
+    <string name="gallery_home">桌面设置</string>
+    <string name="gallery_about">关于平板电脑</string>
+    <string name="gallery_storage">存储空间</string>
+    <string name="gallery_examples">示例页面</string>
+    <string name="gallery_home_summary">主屏幕、程序坞和手势</string>
+    <string name="gallery_about_summary">设备名称、硬件和存储空间</string>
+    <string name="gallery_scaffolds">目录使用 SearchScaffold，点按可在关于平板电脑示例中查看 SettingsScaffold。</string>
+    <string name="gallery_panes">打开桌面设置。窗口宽度达到 720 dp 时，分类和详情会并排显示。</string>
+    <string name="gallery_usage">已用 92 GB，共 256 GB</string>
+    <string name="gallery_empty">没有匹配的组件</string>
+    <string name="gallery_simulated">使用模拟数据，更改仅在预览中生效。</string>
+    <string name="gallery_percent">%1$s  %2$d%%</string>
+    <string name="gallery_general">常规</string>
+    <string name="gallery_workspace">主屏幕</string>
+    <string name="gallery_dock">程序坞</string>
+    <string name="gallery_drawer">应用抽屉</string>
+    <string name="gallery_gestures">手势</string>
+    <string name="gallery_themed">主题图标</string>
+    <string name="gallery_locked">锁定主屏幕布局</string>
+    <string name="gallery_labels">显示应用名称</string>
+    <string name="gallery_scale">图标大小</string>
+    <string name="gallery_taskbar">显示任务栏</string>
+    <string name="gallery_search_bar">显示搜索栏</string>
+    <string name="gallery_suggestions">显示建议的应用</string>
+    <string name="gallery_keyboard">自动弹出键盘</string>
+    <string name="gallery_double_tap">双击休眠</string>
+    <string name="gallery_android">Android</string>
+    <string name="gallery_device_name">设备名称</string>
+    <string name="gallery_demo_name">预览中的名称</string>
+    <string name="gallery_processor">处理器</string>
+    <string name="gallery_memory">内存</string>
+    <string name="gallery_kernel">内核版本</string>
+    <string name="gallery_battery">电池</string>
+    <string name="gallery_version">Hachimi 版本</string>
+    <string name="gallery_android_details">Android 17 QPR2</string>
+    <string name="gallery_processor_details">高通骁龙 8 Gen 2（SM8550）</string>
+    <string name="gallery_memory_details">12 GB LPDDR5X</string>
+    <string name="gallery_storage_details">系统 24 GB\n应用 38 GB\n媒体 30 GB\n可用 164 GB</string>
+    <string name="gallery_kernel_details">5.15.220 bkk-CaT R1</string>
+    <string name="gallery_battery_details" formatted="false">剩余 82%\n10,000 mAh</string>
+    <string name="gallery_version_details">HachimiAOSP 17.2\n小米平板 6S Pro 12.4</string>
+</resources>
