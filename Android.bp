@@ -1,0 +1,27 @@
+// SPDX-License-Identifier: Apache-2.0
+
+package {
+    default_applicable_licenses: ["hachimi_ui_license"],
+}
+
+license {
+    name: "hachimi_ui_license",
+    visibility: [":__subpackages__"],
+    license_kinds: ["SPDX-license-identifier-Apache-2.0"],
+    license_text: ["LICENSE"],
+}
+
+android_library {
+    name: "HachimiUI",
+    srcs: ["src/**/*.kt"],
+    static_libs: [
+        "SpaLib",
+        "androidx.compose.foundation_foundation",
+        "androidx.compose.material3_material3",
+        "androidx.compose.runtime_runtime",
+    ],
+    use_resource_processor: true,
+    kotlincflags: ["-Xjvm-default=all"],
+    sdk_version: "current",
+    min_sdk_version: "31",
+}
